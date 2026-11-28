@@ -1,6 +1,6 @@
 # ALZIEE Portfolio
 
-Portfolio personal **ALZIEE** — creative developer yang berfokus pada **Web Development** dan **Game Development**. Dibangun sebagai single-page website dengan nuansa dark cinematic, tipografi editorial, dan aksen bulan.
+Portfolio personal **ALZIEE** — creative developer yang berfokus pada **Web Development** dan **Game Development**.
 
 ## Tech Stack
 
