@@ -1,0 +1,256 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Core page reset */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+body {
+    background-color: #070b14;
+    color: #fff;
+    font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes fade-in-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Moon illustration - large, atmospheric glow */
+.moon {
+    position: absolute;
+    top: -12%;
+    right: -12%;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    filter: blur(140px);
+    opacity: 0.22;
+    z-index: 0;
+    animation: moonFloat 24s ease-in-out infinite;
+}
+
+@keyframes moonFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50%      { transform: translateY(-35px) rotate(0.8deg); }
+}
+
+/* Geometric ornaments - bottom left grid */
+.ornaments {
+    position: absolute;
+    bottom: 16px;
+    left: 6px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+}
+
+.ornament {
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #f53003;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.5; transform: scale(1); }
+    50%      { opacity: 1; transform: scale(1.3); }
+}
+
+/* Hero section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6rem 1.5rem 3rem;
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+}
+
+/* Oversized Typography */
+.hero h1 {
+    font-size: 5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .hero h1 { font-size: 7rem; }
+}
+
+@media (min-width: 1024px) {
+    .hero h1 { font-size: 11rem; }
+}
+
+.hero p {
+    font-size: 1.25rem;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+    color: #94a3b8;
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+}
+
+@media (min-width: 640px) {
+    .hero p { font-size: 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+    .hero p { font-size: 1.875rem; }
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.875rem 1.5rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-primary {
+    background: #fff;
+    color: #000;
+}
+
+.btn-primary:hover {
+    background: #f3f4f6;
+    color: #000;
+}
+
+.btn-secondary {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #e5e7eb;
+}
+
+.btn-secondary:hover {
+    border-color: #cbd5e1;
+    color: #d1d5db;
+}
+
+/* Mobile menu toggle button */
+#menu-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 999px;
+    transition: background 0.25s;
+}
+
+#menu-btn:hover { background: rgba(240, 240, 240, 0.05); }
+
+/* Mobile menu drawer */
+#mobile-menu {
+    background: #070b14;
+    z-index: 40;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 5rem 2rem;
+    text-align: center;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#mobile-menu.translate-x-full {
+    transform: translateX(100%);
+}
+
+#mobile-menu.translate-x-0 {
+    transform: translateX(0);
+}
+
+.mobile-link {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: color 0.25s;
+}
+
+.mobile-link:hover {
+    color: #ff750f;
+}
+
+/* Grid overlay (atmospheric lighting) */
+.grid-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 50px 50px;
+}
+
+/* Status badge */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.6875rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #f97316;
+    margin-bottom: 1.5rem;
+}
+
+.status-dot {
+    width: 0.375rem;
+    height: 0.375rem;
+    border-radius: 50%;
+    background: #f97316;
+    animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes ping {
+    75%, 100% { transform: scale(2); opacity: 0; }
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}

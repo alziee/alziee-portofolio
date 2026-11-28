@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ALZIEE favicon">
+  <rect width="64" height="64" fill="#000000"/>
+  <path d="M18 52 L32 14 L46 52" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 40 H40" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="51" cy="51" r="4.5" fill="#f97316"/>
+</svg>
