@@ -85,7 +85,7 @@
 
             <h1>Alziee<span class="text-orange-500">.</span></h1>
 
-            <p>Creative Developer bridging clean engineering and high-end editorial aesthetics.</p>
+            <p>We were born to explore.</p>
 
             <div class="flex flex-wrap gap-4">
                 <a href="#works" class="btn btn-primary">Explore Works</a>
@@ -99,7 +99,7 @@
 
     <!-- About Me Section -->
     <section id="about" class="pt-10 pb-24 lg:pt-12 lg:pb-32 px-6 lg:px-16">
-        <div class="max-w-4xl mx-auto text-center">
+        <div class="max-w-7xl mx-auto text-left">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] uppercase tracking-widest text-orange-400 mb-8">
                 <span class="w-2 h-2 rounded-full bg-orange-500 animate-ping"></span>
                 About ALZIEE
@@ -107,11 +107,19 @@
 
             <h2 class="text-4xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tighter leading-none mb-6">Alziee</h2>
 
-            <p class="text-lg sm:text-xl lg:text-2xl font-light tracking-tight text-slate-300 max-w-2xl mx-auto mb-10">
-                Saya adalah pelajar dengan minat mendalam terhadap pengembangan web dan teknologi modern. Saya suka menggabungkan pendekatan teknik yang bersih dengan estetika editorial yang tinggi, menciptakan pengalaman digital yang tidak hanya fungsional tetapi juga estetis.
-            </p>
+            <div class="space-y-5 text-base sm:text-lg lg:text-xl font-light leading-relaxed tracking-tight text-slate-300 max-w-2xl mb-10">
+                <p>
+                    Halo! Saya Muhammad Fitrah Alfarizky, seorang Student Developer dengan minat di bidang Web Development dan Game Development.
+                </p>
+                <p>
+                    Saya senang mempelajari teknologi baru dan mengubah ide menjadi karya digital: membangun website yang fungsional, merancang antarmuka yang menarik, serta mengembangkan game dengan pengalaman bermain yang unik.
+                </p>
+                <p>
+                    Saat ini saya terus mengasah kemampuan pemrograman lewat berbagai proyek. Bagi saya, setiap proyek adalah kesempatan untuk belajar, bereksperimen, dan menciptakan sesuatu yang lebih baik.
+                </p>
+            </div>
 
-            <div class="flex flex-wrap justify-center gap-4">
+            <div class="flex flex-wrap justify-start gap-4">
                 <a href="#contact" class="btn btn-primary px-8 py-4">Beri Pesan</a>
             </div>
         </div>
@@ -258,8 +266,8 @@
                         </svg>
                     </div>
                     <h3 class="text-lg font-bold uppercase tracking-tighter text-white mb-2">Email</h3>
-                    <p class="text-slate-400 text-sm mb-4">hello@alziee.dev</p>
-                    <a href="mailto:hello@alziee.dev" class="text-orange-400 hover:text-orange-300 text-xs uppercase tracking-widest transition-colors">Kirim Email →</a>
+                    <p class="text-slate-400 text-sm mb-4">hello@alziee</p>
+                    <a href="mailto:alziee271k@gmail.com" class="text-orange-400 hover:text-orange-300 text-xs uppercase tracking-widest transition-colors">Kirim Email →</a>
                 </div>
 
                 <!-- GitHub -->
@@ -270,8 +278,8 @@
                         </svg>
                     </div>
                     <h3 class="text-lg font-bold uppercase tracking-tighter text-white mb-2">GitHub</h3>
-                    <p class="text-slate-400 text-sm mb-4">@alziee-dev</p>
-                    <a href="https://github.com/alziee-dev" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 text-xs uppercase tracking-widest transition-colors">Lihat Profil →</a>
+                    <p class="text-slate-400 text-sm mb-4">@alziee</p>
+                    <a href="https://github.com/alziee" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 text-xs uppercase tracking-widest transition-colors">Lihat Profil →</a>
                 </div>
 
                 <!-- Instagram -->
@@ -282,8 +290,8 @@
                         </svg>
                     </div>
                     <h3 class="text-lg font-bold uppercase tracking-tighter text-white mb-2">Instagram</h3>
-                    <p class="text-slate-400 text-sm mb-4">@alziee.dev</p>
-                    <a href="https://instagram.com/alziee.dev" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 text-xs uppercase tracking-widest transition-colors">Ikuti →</a>
+                    <p class="text-slate-400 text-sm mb-4">@alpazieee</p>
+                    <a href="https://instagram.com/alpazieee" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 text-xs uppercase tracking-widest transition-colors">Ikuti →</a>
                 </div>
             </div>
 
